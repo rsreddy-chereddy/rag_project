@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.chroma/
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+.env.*
+!.env.example
